@@ -1,0 +1,26 @@
+{
+  "freecad_version": [
+    "1",
+    "0",
+    "0"
+  ],
+  "maximum_mm": [
+    300.0,
+    100.0,
+    200.0
+  ],
+  "actual_mm": [
+    300.0,
+    99.0,
+    85.41703019562449
+  ],
+  "valid_objects": 35,
+  "step_solids": 35,
+  "step_valid": true,
+  "within_envelope": true,
+  "files": {
+    "futuristic_car.FCStd": 771923,
+    "futuristic_car.step": 2543162,
+    "futuristic_car.stl": 8464184
+  }
+}
